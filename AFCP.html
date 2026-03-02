@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h2> After Class Project </h2>
+        <p id="Vegetables"></p>
+        <p id="vegetables"></p>
+        <p id="vegetables.1"></p>
+        <script>
+            var vegetables = [ "Potato", "Cabbage", "Onions", "Cucumber"]
+            document.getElementById("Vegetables").innerHTML = vegetables.join ("*");
+            document.getElementById("vegetables").innerHTML = vegetables; vegetables.pop();
+            document.getElementById("vegetables.1").innerHTML = vegetables;
+        </script>
+    </body>
+</html>
